@@ -24,8 +24,7 @@ export const Footer = () => {
                         <input
                             type="email"
                             placeholder="Email Address*"
-                            className="bg-transparent border border-gray-500 px-3 py-2 w-full max-w-xs text-sm outline-none focus:border-white"
-                        />
+                            className="bg-transparent border border-gray-500 px-3 py-2 w-full max-w-xs text-sm outline-none focus:border-white"/>
                         <button className="bg-red-600 px-4 py-2 text-sm text-white hover:bg-red-700 transition w-32 cursor-pointer">
                             Subscribe
                         </button>
